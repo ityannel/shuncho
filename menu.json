@@ -1,4 +1,144 @@
 {
+  "2026-12-14": {
+    "breakfast": {
+      "main_dish": "ササミカツ・ｺｰﾝｸﾘｰﾑｺﾛｯｹ",
+      "side_dishes": "パンプキンサラダ / 納豆 / 牛乳",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG_0BvsM6w1v_okreoIze41BJWi11ALquw9QYhS-FfSb_H888rGpOPUQV_VBARq076E2k8jfyLKhTNhma3EpGvzpu4nWG5_O1TBukkEYOtIjVU_SGE4oTRZXTbGnwI59IPykbkqjKswAjuBVYiRiTks6Vzua3c4MjoDAwngCiK_6XWFV00-fwYkXUln6Fj_cpyAS16an_tVT5_8b3Y4-CqZZfS4bc5bWzf3A1xPKnhnX7C1hbD_w7O67Gvi-6LHynElvfjPr2A6nUnJ92FYn-9NqM9PpHSoUytbxswQu3_MFA/recipe-title-main-4884.jpg",
+      "time": "07:25"
+    },
+    "lunch": {
+      "main_dish": "鶏五目炒飯",
+      "side_dishes": "中華スープ / クラッシュゼリー（レモン） / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG4rh2uzW0FIHE36QwInW-dTmdaHP0zxRsFCpd5FFNVDuCkmpwJZVcx_Sv35BNE86saPCyhegI00RTxCVaIG3YQ7-JsblGWJpaoPN5QlLwcxrd2U4cUFUkl97nzUO160yuj_QUXRm-jGOLxdB2E2XpqoiRygv1C1DxaSZXfNzt3_mOhiQh4m4DN_9EDy4bTRRvkTkPAa42qIpf7PwYNvmCSGzoQXxecNlH6tms_0hb3Wq/08849_l.jpg",
+      "time": "12:10"
+    },
+    "dinner": {
+      "main_dish": "豚肉の生姜焼",
+      "side_dishes": "なすのおろし煮 / 納豆 / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG4Wlzwt-kHXTazD0CaitTvThwDpQlIY_Fj2fBl4ecN4phy47Bwc6CnIYNxiSCHMevwEhs-UMPFoFXAJKx5xyzo8h8bFdDzDGAIDGw12SJX1WIPWicCdL0AhQHFQJxYvU-9ORt62jxLBIQmtFLW8nYtrxekkVSLCfzW8WIi7__njJ_ozt4jeMC7ch2A8SmqoAYk4rq0a0jGXsPcQJ4hSmoJ97N3WshyBIZ2Uro-X7bGbb9ViBF0Hqo3WVqX8mJktqS0rWSgNnmxbUHbWpE29szl6BzmFi9r3CPxN9SNXhFR7WsOjb1XTiw2mA9YbhD5B6Iw==/sp_detail_main_PS_KCG_0773L.jpg",
+      "time": "18:00"
+    }
+  },
+  "2026-12-15": {
+    "breakfast": {
+      "main_dish": "厚揚げと根菜の煮物",
+      "side_dishes": "ブロッコリーサラダ / 納豆 / 牛乳",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG4Wlzwt-kHXTazD0CaitTvThwDpQlIY_Fj2fBl4ecN4phy47Bwc6CnIYNxiSCHMev3FW1ISZh-Q6VZXyt27Sfq3u4gp7w89cBORE826lk8TOIIH4Xk91Wb0EF1JUqe16JxVvKgoPSXHBAwJFu6oE2sqAIDhEZqJ3eK3HvI6UaYUpq5YPwmbrftXkcMePaRU3-fMTCtYXxTLvrT4-N3oQVKs9paCRdJ8LfLwwugeYlcUNMbmvVI9Irnl_P89MVG_wKH9hnMjsEJSyR7-urE0-Fao=/PS_KCE_1809M.jpg",
+      "time": "07:25"
+    },
+    "lunch": {
+      "main_dish": "味噌ラーメン",
+      "side_dishes": "御飯 / 春巻 / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/tpvPBYOX1wpNVI1UoNSgEjsCLpxSb6RAYqwla8CkSpa7tLbNlMKACA3CtaAblIR159UWGx9op_My0t9J7O4t7HmDUVDmhKfAHRMqdKaIEeOIIiDgeTFiSgOvb3qutejTiBxBHQeTO2VWNiw1Y0fMyMEyg9gb4dQ1FkXXHwIPMazL4iPwKtiRCmnmkHb-WF5ogf9Bhl5x1NXYHJRHgdZJznyxm_lgLLeR89c4ZpVBhN3EeHxk7qTr0czCddGuIPEg0x3SmCZvVC0lJXMM0684QGYj6pJizImlpFVhDNJhxtgSg8NRXqvwHMO2tCTe3jLt/6413f6aa-a960-4cef-ab79-60b90a0001f7.jpg",
+      "time": "12:10"
+    },
+    "dinner": {
+      "main_dish": "ガーリック醤油チキン",
+      "side_dishes": "ビーフンソテー / 納豆 / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqGyJQy00DPVSHiIu0CFIQyQV122ucsGpRMMXHaqnPy2bQc0ANUOjwtoEIeIkrVloHOkmkYuwrhy-smjHz_pj51ivv-EHWQlXLjpwXTrM_f7Qpd0XRgvS1dkUzsTp1yDMALIBChlLTJjw6LO2QPrAUJkOmnhB4skm__wUKy4a7PA8XoPAu1aivy-X05EsU8j9_eJSFYYoin8uR9JNVhXc3GcI_BB8-FT-mOM0zuSQTI4xRHZDaAwmIZ5Mlph41Uv8B1WqRoLB2vEG3ipDBtzrMnymDZNRaifXhNCs_BugWVA5o/garlic-shoyu-chicken-steak.jpg",
+      "time": "18:00"
+    }
+  },
+  "2026-12-16": {
+    "breakfast": {
+      "main_dish": "ハンバーグ",
+      "side_dishes": "和風サラダ / 納豆 / 牛乳・ピルクル",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG_2XnK54UA_-ho_5akfts4ugkGm5ZWd8wUfwhcP4dwPt6YxLJTAG-0ITX15QEuJfhzWMR1Buh4h5zYeGkxd726cBVcETFj4XdqyjKjHJ0E_ep9dfeOCVQnoyexEf1A_7J_F6SRVIsJ_NbxYiLv_-eMn-jO3iN4wLtyHYDxKaqgBiTiurRrSMZew9xAniFKagn3s3dayHIEhnZSuj5ftsZtsUsLQH-I5OU1fExhZP98GzU6p4QYlBZS4LKmYI_1k32V5IUEbODPFNopkwSLmMamjRC6tKgLHpERIdz21F2Q8h/1.jpg",
+      "time": "07:25"
+    },
+    "lunch": {
+      "main_dish": "鶏肉の回鍋肉丼",
+      "side_dishes": "コンソメスープ / マンゴープリン / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqGz9T5d7WQzxswFkpq_hm9m0E-WazFl2FqjAoWzqNGrzztWki1TOPFl3pRlxO_jg7xJWAWr8dRCYp9_UUrh1VxdIAJZqgbGDd_8-yNEsiJqhxpcLWynd5H6D-AcI_ARs1q0nlaszdaphzU_7WE1CWzRdMR1MAGEC9FSYs34nLOc24pWEgO_23iTpmy5OGYX557QNkcQm60Ig8Db5kPlBzCRDoiO4drxxbR-Eg6buXAwgwispkS1YVTw6CAzgt8O_V9xJE8mVz6352YmsDOw2rMKHHTm4SP2Z9DzTuZ2Js_h24-UFVdt74N929IonW468a_Mz93C_AbLBtwKijhdRCaKPPILK__QIwO_wYcs9ZMCDlB60oNNM5jbDbuu7oIln8WFNTyoGXzkysm9j8bTf94wm_4hOtKoL1-OsMJu9Fuu8N0Oxeao7gT5HLnfQIss9-g7_kVvictR-VTDt7eDpIgAxWuzrdyZwVR675_DaGTWfdUcJ0oe_VB1n28GKldeWdtXzDJ8BpQ0qARGU2HrJo2XQKDc9003X5ENzSc_7PfkB3Lbjl-Z2rCCowfMd3vbWvN3zvtqfrJ7idAtAasClU6eUwFAlsT9QTN8JT9Kqk0y3y0JY_PuPJxOZ1mQ3hpAzuTKcZOk3bg_pji5PjErLFEWa5lp4ZGKBw0V9Sep_-6o3tcl7O45TeZag4wH7o-xonh9kVfsUegLSKbRvIxE9Lgreiy_ENMgqxfptNMqX2Sg9sSyd703WUIpC85Q2sfYre-21CShBJIvAJf8pOyNyuvgGwGf0JbU5VFrKoHGRAa0zw/E382ADE383A3E38399E38384E381A8E9B68FE883B8E88289E381AEE38394E383AAE8BE9BE591B3E5998CE4B8BCE59B9EE98D8BE88289E9A2A8-E383ACE382B7E38394-E383A1E382A4E383B3-E58699E79C9F.jpg",
+      "time": "12:10"
+    },
+    "dinner": {
+      "main_dish": "はんぺんフライとかつおカツ",
+      "side_dishes": "納豆 / アレルギー8品目 / 卵",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG50r7jx1GW52xVVuTKE0Psae_PNSe58uZT9PDg5JiH_WZbC2-zZqco-hfTLvUkJty01MRXjiUG9jjWcrldXCcpg5xEzdeQrIf0oXcyUzr7-g0G8haRCDbuOmwj_rZuyZ8jfYJ2Uf6DoDCqGxQ-PylN0zMKseI-iXGAyHKsPzGj4OrtvQGdN0sJvM-MC0TacXuA2Ycm_Zx_TOBZLXvYlpOYV-rdmS-JDkd7d-jpzP83NddJdgw0OWrB69v9SxD7znnwaNqYo64zt6UWhesIb9G3sI4NVe0852XxP6de9e4of9n5asUdKZMHj8QDvyV6BTE_WAzgenNmvh6r_uHynO9bI=/72dff8f866f47f5caa7c16b53dd7f3f5b73e33ce.850x0.cut.jpg",
+      "time": "18:00"
+    }
+  },
+  "2026-12-17": {
+    "breakfast": {
+      "main_dish": "チキンナゲット",
+      "side_dishes": "グリーンサラダ / 納豆 / 牛乳",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG6tvzJzvG5yiJbX-ooSoNvEVdCvrHSigyGS8s_8ed1gKMYmRB07W-ygMuGGUsF1_WxDEqi8Ks9jpx3lsZUAB9d73fDeWrul7QEfqJs-CVAUjyNZtpNqLWfMOrL6wChcopRTV2YhR7a13zHa0IihnEEiLJPA1DvFiM_gMECJdUEwr0gXMFY9XAl15D8Q95-690Jus43yUk384p0ZspYw_U414mB9MmfoBhc60JHBGZeX7-VlKlAAafPFrAbKazSrbR6Hll4SCJcE7Y1UdF1ESWhIfEm0zxZe-zOKxGbwvC8U9X2_ZrouAHnOSxnJt1kaJ2RNzWHqPR1LsUaAeR27gFRbxYZspQ4cuvUht0f6Ya9-e/recipe_main_image_708260.jpg",
+      "time": "07:25"
+    },
+    "lunch": {
+      "main_dish": "鶏肉のごま漬焼丼",
+      "side_dishes": "ベジタブルスープ / 春雨中華サラダ / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqGwStt1OW4uZTV2WUvb8w98LsOuhahNlTN5PqbCxzOQAn9RxveRTCQBWTnue0EbUy-N3ihonwW0GuIXNEKNcPyulJZkTVxKCslUwt7AnY8481tImt72UILoAEn6FNuxBzRndF0YL0tXZFM7E6dcgzACyAQoZS0yY8OiztkD6wFCZDpp4QeLJJv_8FCsuGuzwPF6DwLtWor8vl9ORLFPI_f3g3BxZ78aq4hUU9U2noqJsRCVHgpMHh4hh4MbwzTrmoNOQXdiYuUe_6mLAfaHYiY88cAv2lljb-KCt-imker1wVg2TUWon14TQrPwboFlQOaA==/20251022-072819591.jpg",
+      "time": "12:10"
+    },
+    "dinner": {
+      "main_dish": "豚肉の黒胡椒焼き",
+      "side_dishes": "おかか和え / 納豆 / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqGzIsUq_8fWLYbn3AVDEgKzm5ovWqbVGimPYUQjspM0_id0XRgvS1dkUzsTp1yDMALIBChlLTJjw6LO2QPrAUJkOmnhB4skm__wUKy4a7PA8XoPAu1aivy-X05EsU8j9_ePLOD6r6kcTkvq8XxmYp4dAki48kMsDMxZszV9jCxuR9_uRmsnLplM-BWKNJp42jKvwA5LEfbWKv-YhZYR2KAHbyjrNBw9iXW4gDGS-NANVS/mm8407.jpg",
+      "time": "18:00"
+    }
+  },
+  "2026-12-18": {
+    "breakfast": {
+      "main_dish": "野菜のケチャップ炒め",
+      "side_dishes": "スパゲティサラダ / 納豆 / 牛乳",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG4Wlzwt-kHXTazD0CaitTvThwDpQlIY_Fj2fBl4ecN4phy47Bwc6CnIYNxiSCHMev3v18iE2nuVrO8ZnP7w_kQ7ye0t300bxJxzI-fhNrV298XpJFUiwn81vFiIu__54yf6M7eI3jAu3IdgPEpqqAGJOK6tGtIxl7D3ECeIUpqCfezd1rIcgSGdlK6Pl-2xm2_4sWGKbTPIsz_dbXLFzqdHlRkDJ42VsBEgILJl7u_fTjkEecHn7E90BTy4pAIGo6AzUPRsotg13hxLzm_YzBXc=/PS_KCW_0911M.jpg",
+      "time": "07:25"
+    },
+    "lunch": {
+      "main_dish": "きつねうどん",
+      "side_dishes": "青菜御飯 / 今川焼き / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG_2XnK54UA_-ho_5akfts4ugkGm5ZWd8wUfwhcP4dwPtQuVuEsCexW1Jh-1ysrY6J9b3TyM4MzuBiejUg7LuC81XU2OgMbjDs2vE8LFacTF6xTVIKJp3F4qwphVSzqXOOs8lBV97Sf9hWzkUrnw0QBahcC1KAZX6XJPpTppXY__GDP0A9T_qO2D4BVI35_Ljsdn5-tijhvRY18nvB4dPicb8RuxQFQLBYu9OJc_HzFqFcJ_VoRKZS3Eh0yjwlTxKfCuAP60cqqvHvmIXMgh214iYiJ8gzn4f5xa6mvTqcWtu/1.jpg",
+      "time": "12:10"
+    },
+    "dinner": {
+      "main_dish": "チキン南蛮",
+      "side_dishes": "ナムル / 納豆 / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG0bGnw-n9YRtmSPKve4VMr1o7RFU2bcNC-EfKOgUu8WigcjldUyeQ0DxEyIJi9SXrMcC4kWL1MIeuFMwWL2H4DsM7mZuzFZ2KBkzXcu9T4df0Cte9kDsTmjG3qIqYrE5xcEyg9gb4dQ1FkXXHwIPMazL4iPwKtiRCmnmkHb-WF5ogf9Bhl5x1NXYHJRHgdZJznyxm_lgLLeR89c4ZpVBhN18g5oNnegAyJdBvUcHHA6l09TFZ8KUgNFFTldEBXbMGLIbtiyYvarY6UDB60GfQa33CrOg7nkzppWrSe0qv9Qp/220501chickennanban1.jpg",
+      "time": "18:00"
+    }
+  },
+  "2026-12-19": {
+    "breakfast": {
+      "main_dish": "アジフライ",
+      "side_dishes": "大根サラダ / 納豆 / 牛乳・ジュース",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG0bGnw-n9YRtmSPKve4VMr1o7RFU2bcNC-EfKOgUu8WigcjldUyeQ0DxEyIJi9SXrJtSkdGtCDq-KppNFsBjpyL8gW4OnAoRfoYVHjDjC3yAACh2dgwCC_3iQPAPe3XrpsEyg9gb4dQ1FkXXHwIPMazL4iPwKtiRCmnmkHb-WF5ogf9Bhl5x1NXYHJRHgdZJznyxm_lgLLeR89c4ZpVBhN2J5NGJWZdKnMl6sB2WUum1Gyu8aPYu4aatHKVEPfx61dSXl8IB3WhWawsspyyI5o6hc57PQoVCjTa314Qi27O_/1804_82_azifried_top.jpg",
+      "time": "07:45"
+    },
+    "lunch": {
+      "main_dish": "鶏肉の辛味噌丼",
+      "side_dishes": "清し汁 / 青菜の梅和え / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqGz9T5d7WQzxswFkpq_hm9m0E-WazFl2FqjAoWzqNGrzztWki1TOPFl3pRlxO_jg7xJWAWr8dRCYp9_UUrh1VxdIAJZqgbGDd_8-yNEsiJqhxpcLWynd5H6D-AcI_ARs1q0nlaszdaphzU_7WE1CWzRdMR1MAGEC9FSYs34nLOc24pWEgO_23iTpmy5OGYX557QNkcQm60Ig8Db5kPlBzCRDoiO4drxxbR-Eg6buXAwgwispkS1YVTw6CAzgt8O_V9xJE8mVz6352YmsDOw2rMKHHTm4SP2Z9DzTuZ2Js_h24-UFVdt74N929IonW468a_Mz93C_AbLBtwKijhdRCaKPPILK__QIwO_wYcs9ZMCDlB60oNNM5jbDbuu7oIln8WFNTyoGXzkysm9j8bTf94wm_4hOtKoL1-OsMJu9Fuu8N0Oxeao7gT5HLnfQIss9-g7_kVvictR-VTDt7eDpIgAxWuzrdyZwVR675_DaGTWfdUcJ0oe_VB1n28GKldeWdtXzDJ8BpQ0qARGU2HrJo2XQKDc9003X5ENzSc_7PfkB3Lbjl-Z2rCCowfMd3vbWvN3zvtqfrJ7idAtAasClU6eUwFAlsT9QTN8JT9Kqk0y3y0JY_PuPJxOZ1mQ3hpAzuTKcZOk3bg_pji5PjErLFEWa5lp4ZGKBw0V9Sep_-6o3tcl7O45TeZag4wH7o-xonh9kVfsUegLSKbRvIxE9Lgreiy_ENMgqxfptNMqX2Sg9sSyd703WUIpC85Q2sfYre-21CShBJIvAJf8pOyNyuvgGwGf0JbU5VFrKoHGRAa0zw/E382ADE383A3E38399E38384E381A8E9B68FE883B8E88289E381AEE38394E383AAE8BE9BE591B3E5998CE4B8BCE59B9EE98D8BE88289E9A2A8-E383ACE382B7E38394-E383A1E382A4E383B3-E58699E79C9F.jpg",
+      "time": "12:25"
+    },
+    "dinner": {
+      "main_dish": "豚肉のバーベキュー炒め",
+      "side_dishes": "白菜の煮浸し / 納豆 / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqGyVWO9rjUsCa-wounJiBhP_Yzo7GyHF9Cay5BQcc0xW3QMz0q5xMbZMZlJ2gw8d_TjenlprX9sFdlGf4CPyK5IWWj476CkIZLibC0tQAEvSwm6zjfJSTfzinRmyljD9TjXiYH0yZ-gGFzrQkcEZl5fv5WUqUABp88WsBsprNKttHoeWXhIIlwTtjVR0XURJaElmx6UzOCJy3EqZa6oIEozfcFz7M8Qa582eg1QSTHXkgru5VTWqRxz7nKgQ6wXQibqwkz-NVeXiqswmjW_hcFIQ=/ryuji_2201_1.jpeg",
+      "time": "18:00"
+    }
+  },
+  "2026-12-20": {
+    "breakfast": {
+      "main_dish": "ひじきと大豆の炒り煮",
+      "side_dishes": "野菜サラダ / 納豆 / 牛乳・コーンフレーク",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG_2XnK54UA_-ho_5akfts4ugkGm5ZWd8wUfwhcP4dwPtmRVmoK0CpWZOgvkljEUVbsMOaQoD-EeZYnH_1oAY3GP3Oh_Wo3sDoQV1M7A798PjOF3oFOUzpTCC0GR1qqpgwfF6SRVIsJ_NbxYiLv_-eMn-jO3iN4wLtyHYDxKaqgBiTiurRrSMZew9xAniFKagn3s3dayHIEhnZSuj5ftsZttFX9rGm7dm0ZjzNnnFPPia6ovx9OCfEMZsMyrgLBGZhSJ6Ea_lMACNRDrdwTYCgM3Wvo0feMf_ZnoBfJ7fgq8n/1.jpg",
+      "time": "07:45"
+    },
+    "lunch": {
+      "main_dish": "鶏肉の照り焼丼",
+      "side_dishes": "卵スープ / デザートムース(ぶどう) / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG7i1BwY0I1VtB4lbFsIUi3kbAIo73lCvAUJwPbSxnJPRPgKgg57-VzesSrdPAoimz1xPgpl9kgHN7SdIQayYij_yy5lGDs65X2IVe3LYoUA7aE4-W9uPEB76D8ZD-3inzOxrYG5tFG5kVMAHJXNVkDgUUjQfrSz3EoTjCHnQc5VLy081uZa8lDuwdcy3vRMShi8c3NA3LcwolKH4X2ggzLEYvY_K0s3lt2VfpEB3fpd_ORCM9j_5Vh4Ab1pR0kW4mu5wxKziDWijY6e8eDiFlZc=/00001422.jpg",
+      "time": "12:25"
+    },
+    "dinner": {
+      "main_dish": "豚肉のジンギスカン風炒め",
+      "side_dishes": "お浸し / 納豆 / アレルギー8品目",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG4Wlzwt-kHXTazD0CaitTvThwDpQlIY_Fj2fBl4ecN4phy47Bwc6CnIYNxiSCHMev-9ZMrGq7I6DpfME6D-4YREH8VGd8L_2ltKnNyVuA6D58XpJFUiwn81vFiIu__54yf6M7eI3jAu3IdgPEpqqAGJOK6tGtIxl7D3ECeIUpqCfezd1rIcgSGdlK6Pl-2xm20fVODoH_hL1CjxgpbY5Xy_7FkDfiQdBvGNhYRasBw3NFWC0o7wke-DR5OCKYq49Y_YGHZjDs4rLGV8aJNIJ_do=/PS_KCY_0018M.jpg",
+      "time": "18:00"
+    }
+  },
   "2026-12-07": {
     "breakfast": {
       "main_dish": "オムレツとウインナー",
@@ -55,7 +195,7 @@
     "dinner": {
       "main_dish": "サバの味噌煮",
       "side_dishes": "春菊のごま和え / 納豆 / アレルギー8品目",
-      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG4S1Z0wwVwB5w89RC7mKVDYBlSqi4pb5FQ00xoxi2eC5Jh4_cgg0IslHUuOs9GNLQF5AIkF5ufravNJxcETSXVQyZnNEdiOtYSGUogUc1FfvMro5GnM9_s4WkPjSf8zf7MtHIBNcBJSWnjXMENmNoOS2eiSEH9UFMUGx5umFQpyDceuYj4tCAL32TXehrVzoFxaqr2tl_kO7YUvWhPEV5oKerAgi5SmEbi3Wl2dXaDdw8o6zQcPYl1uIAxkvjQDVUg==/r_00847_mv.jpg",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG91D0jtYA8ffcvNYEaSWqFiu6NEj1MaTdZ-CPt-6YVVlxyY7tEABkq5AmX6qnvqGZnCdh8w7d9a5FjOgo6GXSoDLJnsVy0gb1PakuTV2D58WjBBSva49GOyy8gqnSXM2Hlxo9GdzNlmSFvpib3ht_39WBhYR-kakwv6tXhUZOSSNL6_-q_j_Il6wljVgYr7orWKaTgLhyaJ6AkvSZ4o4ybYXYiZmUSvr1xEABZVhVOqX5GNh5eJygcKXsN8D_2ZwoD-OhmRHv_ihyDW6sTfF6LA=/sabaniyoko.JPG",
       "time": "18:00"
     }
   },
@@ -83,7 +223,7 @@
     "breakfast": {
       "main_dish": "ロールキャベツ",
       "side_dishes": "枝豆入りサラダ / 納豆 / 牛乳",
-      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG6tvzJzvG5yiJbX-ooSoNvEVdCvrHSigyGS8s_8ed1gKMYmRB07W-ygMuGGUsF1_WxDEqi8Ks9jpx3lsZUAB9d405owSD8xwABZ90b4aEqFIKTwBV3Ai-w-OZxe6unPz26VXdtfiwffmc2BUPsZCzi6LJPA1DvFiM_gMECJdUEwr3qimhSag2hBGqXWvSaZ_3Zus43yUk384p0ZspYw_U414mB9MmfoBhc60JHBGZeX7-VlKlAAafPFrAbKazSrbR6Hll4SCJcE7Y1UdF1ESWhKVuQpi9HqkpRsf_GmWNe2VUwXXbzsFwbLZi4OmPz_AfhRdtYc2zrRwfX1uXVFv_QSq1lvnSvl7w5n3pDzYkyWw/recipe_main_image_705646.jpg",
+      "image_url": "https://msp.c.yimg.jp/images/v2/FUTi93tXq405grZVGgDqG6tvzJzvG5yiJbX-ooSoNvEVdCvrHSigyGS8s_8ed1gKMYmRB07W-ygMuGGUsF1_WxDEqi8Ks9jpx3lsZUAB9d405owSD8xwABZ90b4aEqFIKTwBV3Ai-w-OZxe6unPz26VXdtfiwffmc2BUPsZCzi6LJPA1DvFiM_gMECJdUEwr_1Y4fKIGcR9NvU95vUxZfS_mp-JDscMyPVJYhPAQW8Q9hXIRsGLUXKL4kQwurp09pxk6TduD-mOLk-MSssURZrmWnhkYoHDRX1J6n_7qje1yXs7jlN5lqDjAfuj7GieH2RV-xR6AtIptG8jET0uCtxF1DZFBtaMYy27TKhboPNcn4PLxvQ1QokIiBNprYjw1okmGY-GoMbuvcUcAxJhH3-0x5siMypGEJBIJ9WusNhw=/recipe_main_image_705646.jpg",
       "time": "07:25"
     },
     "lunch": {
